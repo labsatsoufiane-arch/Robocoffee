@@ -1,6 +1,6 @@
 # RoboCoffee — cahier des charges fonctionnel
 
-**Version 1.0 — 25/12/2026 — validé par Soufiane Labsat**
+**Version 1.1 — 25/12/2026 — validé par Soufiane Labsat**
 
 > Les valeurs **en gras** sont les choix de conception retenus. Toute évolution
 > passe par une nouvelle version datée, jamais par une correction silencieuse.
@@ -86,7 +86,7 @@ simulé. C'est ce qui permettra de le porter tel quel sur une machine réelle.
 
 ## 5. Modes de marche
 
-Modèle GEMMA simplifié à six états. **C'est la partie qui distinguera ce projet
+Modèle GEMMA simplifié à sept situations. **C'est la partie qui distinguera ce projet
 d'un exercice d'école** : presque personne ne traite les modes de marche, et c'est
 la première chose qu'un intégrateur regarde.
 
@@ -177,7 +177,7 @@ Reprend le contrat d'échange défini dans le dossier technique : `DB10 Cmd_PC`
 | Périmètre et exclusions | ✅ validé | 25/12/2026 |
 | Trois recettes et leurs paramètres | ✅ validé | 25/12/2026 |
 | Grandeurs simulées et seuils | ✅ validé | 25/12/2026 |
-| Six modes de marche | ✅ validé | 25/12/2026 |
+| Sept situations de conduite | ✅ validé | 25/12/2026 |
 | Sept défauts et leurs comportements | ✅ validé | 25/12/2026 |
 | Exigences de performance | ✅ validé | 25/12/2026 |
 
@@ -191,3 +191,4 @@ séance de démonstration v1 du 27/02/2027.
 |---|---|---|
 | 0.1 | 25/12/2026 | Rédaction initiale, six points soumis à validation |
 | 1.0 | 25/12/2026 | Six points validés, document de référence |
+| 1.1 | 25/12/2026 | Correction : le modèle de conduite compte **sept** situations et non six — le tableau de la section 5 en a toujours listé sept (A1, F1, F2, A2, A5, D1, A6), seul le texte d'introduction disait six. Aucune exigence modifiée. |

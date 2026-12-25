@@ -1,4 +1,4 @@
-# RoboCoffee — entrées-sorties, adressage et convention de nommage
+00# RoboCoffee — entrées-sorties, adressage et convention de nommage
 
 **Version 1.0 — 25/12/2026**
 Dérivé du document `01_CAHIER_DES_CHARGES.md` v1.0, sections 4 et 6.
