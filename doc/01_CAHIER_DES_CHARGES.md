@@ -1,11 +1,9 @@
 # RoboCoffee — cahier des charges fonctionnel
 
-**Version 0.1 — 25/12/2026 — à valider par Soufiane Labsat**
+**Version 1.0 — 25/12/2026 — validé par Soufiane Labsat**
 
-> Les valeurs **en gras** sont des propositions chiffrées. Elles sont toutes
-> défendables, mais ce sont **tes** choix de conception : relis-les, change ce qui
-> te paraît faux, et assume-les. En entretien, on te demandera pourquoi 92 °C et
-> pas 85, et la bonne réponse n'est jamais « c'était dans le modèle ».
+> Les valeurs **en gras** sont les choix de conception retenus. Toute évolution
+> passe par une nouvelle version datée, jamais par une correction silencieuse.
 >
 > Chaque exigence porte un identifiant `EX-xx` et un **critère de vérification**.
 > Une exigence qu'on ne sait pas vérifier n'est pas une exigence, c'est un souhait.
@@ -165,24 +163,31 @@ Reprend le contrat d'échange défini dans le dossier technique : `DB10 Cmd_PC`
 
 À traiter dans les documents suivants, pas ici :
 
-- **Liste des entrées-sorties et adressage** → document 02, séance du 14/01
+- **Liste des entrées-sorties, adressage et convention de nommage** → document 02
 - **GRAFCET de production et de conduite** → document 03, séance du 16/01
-- **Architecture du programme et conventions de nommage** → document 03
+- **Architecture du programme en blocs** → document 03
 - **Maquette des écrans IHM** → séance du 28/01
 
 ---
 
 ## 10. Validation
 
-| Point | Statut |
-|---|---|
-| Périmètre et exclusions | ⬜ à valider |
-| Trois recettes et leurs paramètres | ⬜ à valider |
-| Grandeurs simulées et seuils | ⬜ à valider |
-| Six modes de marche | ⬜ à valider |
-| Sept défauts et leurs comportements | ⬜ à valider |
-| Exigences de performance | ⬜ à valider |
+| Point | Statut | Date |
+|---|---|---|
+| Périmètre et exclusions | ✅ validé | 25/12/2026 |
+| Trois recettes et leurs paramètres | ✅ validé | 25/12/2026 |
+| Grandeurs simulées et seuils | ✅ validé | 25/12/2026 |
+| Six modes de marche | ✅ validé | 25/12/2026 |
+| Sept défauts et leurs comportements | ✅ validé | 25/12/2026 |
+| Exigences de performance | ✅ validé | 25/12/2026 |
 
-Une fois ces six lignes cochées, le document passe en version 1.0 et sert de
-référence. Toute évolution ultérieure se fait par une nouvelle version datée, pas
-par une correction silencieuse.
+**Document de référence à compter du 25/12/2026.** Les 29 exigences `EX-xx` sont
+opposables : le programme automate sera recetté contre elles, une par une, à la
+séance de démonstration v1 du 27/02/2027.
+
+### Historique des versions
+
+| Version | Date | Changement |
+|---|---|---|
+| 0.1 | 25/12/2026 | Rédaction initiale, six points soumis à validation |
+| 1.0 | 25/12/2026 | Six points validés, document de référence |
